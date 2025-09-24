@@ -1,0 +1,29 @@
+{
+  "team": [
+    {
+      "id":1,
+      "name": "Sean",
+      "last_name": "Last name"
+    },
+    {
+      "id":2,
+      "name": "Patrick",
+      "last_name": "Last name"
+    },
+    {
+      "id":3,
+      "name": "Thomas",
+      "last_name": "Last name"
+    },
+    {
+      "id":4,
+      "name": "Mark",
+      "last_name": "Last name"
+    },
+    {
+      "id":5,
+      "name": "Sinead",
+      "last_name": "Last name"
+    }
+  ]
+}
